@@ -1,0 +1,17 @@
+{
+  "name": "local/dtr-system",
+  "description": "Employee Daily Time Record system with ZKTeco WL20/K30 integration (pure PHP, no third-party dependencies)",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "ext-pdo": "*",
+    "ext-pdo_mysql": "*",
+    "ext-sockets": "*",
+    "ext-mbstring": "*",
+    "ext-zlib": "*",
+    "ext-iconv": "*"
+  },
+  "autoload": {
+    "psr-4": { "App\\": "src/" }
+  }
+}

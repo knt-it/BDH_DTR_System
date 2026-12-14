@@ -1,0 +1,26 @@
+/* employee clock pages: share the admin design system (app.css) */
+body.clockpage{min-height:100vh}
+.ckbar{display:flex;align-items:center;justify-content:space-between;height:var(--top);padding:0 20px;background:var(--card);border-bottom:1px solid var(--line)}
+.ckbar .brand{font-size:22px;margin:0}
+.kiosk{width:100%;max-width:480px;margin:0 auto;padding:24px 16px 40px}
+.kiosk h2{margin-top:0}
+.timecard{text-align:center;padding:26px 20px}
+.org{font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);font-size:13px;margin-bottom:6px}
+.bigclock{font-size:clamp(40px,13vw,60px);font-weight:600;color:var(--brand);font-variant-numeric:tabular-nums;line-height:1.1}
+.date{color:var(--muted);margin-top:4px}
+.clockform{display:grid;gap:16px}
+.clockform input{font-size:20px;min-height:52px}
+.btnrow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.btnrow button{min-height:60px;font-size:17px;text-transform:uppercase;letter-spacing:.04em;color:#fff;border:0}
+button.in{background:var(--ok)}button.out{background:#d9680f}
+button.in:hover{background:var(--ok);filter:brightness(1.1)}button.out:hover{background:#d9680f;filter:brightness(1.1)}
+:root[data-theme=dark] button.in,:root[data-theme=dark] button.out{color:#06121d}
+button.view{background:transparent}
+.result{border-radius:var(--radius);padding:24px 16px;margin:0 0 22px;text-align:center;border:2px solid}
+.result.ok{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.result.bad{background:var(--err-soft);border-color:var(--err);color:var(--err)}
+.result.view{background:var(--brand-soft);border-color:var(--brand);color:var(--brand)}
+.tick{font-size:52px;line-height:1}.what{font-size:18px;font-weight:700}.when{font-size:42px;font-weight:700;font-variant-numeric:tabular-nums}.who{font-size:20px;font-weight:700;margin-top:4px}
+table.today td{padding:12px 4px}.today td:last-child{text-align:right;font-weight:700}
+.btn.done{display:flex;width:100%;min-height:52px;font-size:17px;margin-bottom:12px}
+@media(max-width:480px){.ckbar{padding:0 12px}}
